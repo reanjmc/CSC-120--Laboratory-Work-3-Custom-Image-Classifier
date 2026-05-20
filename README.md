@@ -1,6 +1,6 @@
 ### https://colab.research.google.com/drive/1TM7--O3VQFNYv4rQOgQGzD9BptGylN8S?usp=sharing - LW3 Custom Image CLassifier Google Collab 
 
-
+### https://drive.google.com/file/d/1r0m2mdijyY0xIGIO7lIU5O_Nv637QMQO/view?usp=sharing - my_image_classifier.keras MODEL SAVED
 
 
 **Part 2: Training and Evaluating the Image Classification Model**
